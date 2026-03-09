@@ -60,18 +60,13 @@ common=" -fPIC ${OPTLEVEL} \
  -fno-strict-aliasing \
  -fwrapv \
  -fno-stack-protector \
- -ffp-contract=off \
- -Werror -Wextra -Wno-unknown-warning-option \
- -Wno-attributes \
- -Wno-cast-function-type \
+ -Wextra \
  -Wno-clobbered \
  -Wno-empty-body \
- -Wno-implicit-fallthrough \
  -Wno-missing-field-initializers \
  -Wno-overflow \
  -Wno-parentheses \
  -Wno-pointer-sign \
- -Wno-pointer-to-int-cast \
  -Wno-sign-compare \
  -Wno-type-limits \
  -Wno-uninitialized \
